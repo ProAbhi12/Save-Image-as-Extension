@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Save Image As Type",
+  "version": "1.0",
+  "description": "Save images as PNG, JPG, or WebP via context menu.",
+  "permissions": ["contextMenus", "downloads", "offscreen"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
